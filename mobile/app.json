@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "LinkedIn",
+    "slug": "linkedin-clone",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "linkedinclone",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "backgroundColor": "#1B1F23"
+    },
+    "android": {
+      "package": "com.yourname.linkedinclone"
+    },
+    "ios": {
+      "bundleIdentifier": "com.yourname.linkedinclone"
+    },
+    "plugins": [
+      "expo-web-browser"
+    ]
+  }
+}
