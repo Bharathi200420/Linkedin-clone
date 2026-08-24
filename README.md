@@ -567,18 +567,6 @@ The project currently contains the major application modules required for a Link
 
 The project is being developed incrementally, with backend security, API reliability, image handling, authentication, and mobile UI integration being actively refined.
 
-## Git Configuration
-
-The repository should exclude local and generated files such as:
-
-```text
-node_modules/
-.env
-uploads/
-.expo/
-```
-
-A `.gitignore` file should be committed so that credentials and generated files are not accidentally pushed.
 
 ## License
 
