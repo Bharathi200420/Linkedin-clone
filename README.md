@@ -1,15 +1,3 @@
-This README is already strong. I’d make a few changes before using it as the final `README.md`:
-
-* Fix the folder-tree alignment.
-* Clarify that Google OAuth uses the **Web application** client ID for your current Expo setup.
-* Mention that `.env` is intentionally excluded from Git.
-* Make the database migration section clearer instead of saying “ALTER TABLE statements provided during development.”
-* Add a **Current Status** section.
-* Add a **Security** section because you’ve recently done the JWT-authenticated-user security pass.
-* Mention Android/USB development more clearly.
-* Avoid claiming features that are only partially implemented if you haven’t verified them yet.
-
-A polished version would be:
 
 # LinkedIn Clone — Mobile Application
 
